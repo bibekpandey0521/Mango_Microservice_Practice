@@ -11,7 +11,14 @@
         ///      "discountAmount": 10,
         ///      "minAmount": 20
         ///    }
-        /// </summary>
+        /// 
+        /// 
+        /// _respons.Result will contains value from CouponDto which is being mapped from coupon
+        /// </summary>à
+        /// 
+        ///
+
+
         public object? Result { get; set; }
         public bool IsSuccess { get; set; } = true;
         public string Message { get; set; } = "";
